@@ -204,6 +204,8 @@ while True:
           
   elif a==8:
       print("Load Data ")
+      save_category_
+
       
   elif a==9:
     print("Save Data")

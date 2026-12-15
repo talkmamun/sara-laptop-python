@@ -1,0 +1,17 @@
+[
+    {
+        "name": "aa",
+        "amount": 100,
+        "category": "aaa"
+    },
+    {
+        "name": "bb",
+        "amount": 200,
+        "category": "bbb"
+    },
+    {
+        "name": "cc",
+        "amount": 300,
+        "category": "ccc"
+    }
+]
